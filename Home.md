@@ -1,5 +1,7 @@
 > **Last revision:** 2 February 2016</p>
 
+**For latest documentation:** https://github.com/uic-evl/omicron-unity/wiki
+
 **Unity Version:** 5.2.3
 
 **getReal3D Version:** 3.2.3
